@@ -97,9 +97,6 @@ The dataset contains student demographic, social and academic information.
 
 **Aryan Doke**
 
-Electronics and Computer Science Engineering Student
-
-SIES Graduate School of Technology
 
 ## 📌 Disclaimer
 
